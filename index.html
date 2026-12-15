@@ -312,7 +312,7 @@ function nextHTML(q,n){
 const nmSize=t=>{const l=[...t].length;return l<=8?5.4:l<=11?4.4:l<=15?3.5:2.9};
 function scrHTML(cur,q,L,n){
   const shop=S.set.shop?`<div class="shop">${esc(S.set.shop)}</div>`:'';
-  if(!cur)return wallHTML(L,n)+shop+`<div class="idle"><div><h1>ส่งรูปของคุณ<br>ขึ้นจอนี้</h1><p>สแกน QR เลือกรูป เขียนข้อความสั้น ๆ แล้วกดส่ง รูปจะมาติดบนจอนี้ทันที</p></div><figure class="pr qbig">${qr(link())}<figcaption>สแกนตรงนี้</figcaption></figure></div>`;
+  if(!cur)return wallHTML(L,n)+shop+`<div class="idle"><div><h1>ส่งรูปของคุณขึ้นจอนี้</h1><p>สแกน QR เลือกรูป เขียนข้อความสั้น ๆ แล้วกดส่ง รูปจะมาติดบนจอนี้ทันที</p></div><figure class="pr qbig">${qr(link())}<figcaption>สแกนตรงนี้</figcaption></figure></div>`;
   const o=cur.o,nm=o.name||'ใครสักคนในร้าน';
   return wallHTML(L,n)+shop
     +`<div class="stage">${prt(o,'hero',o.img?o.msg:'')}<div class="info"><div class="name" style="font-size:${nmSize(nm)}cqw">${esc(nm)}</div>${o.tb?`<span class="tb">โต๊ะ ${esc(o.tb)}</span>`:''}<div class="left">ขึ้นจออีก <span class="sec">${Math.ceil((cur.en-n)/1000)}</span> วินาที</div></div></div>`
